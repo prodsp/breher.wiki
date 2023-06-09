@@ -7,6 +7,19 @@ We continued the disassembly of the old Brewie device. This Wiki page is a summa
 <br clear="left"/>
 This is a valve. A silicone tube is running through the plastic case. A TowerPro MG996R servo is squeezing a plastic spiral piece to the wall of the assembly, tightening the silicone tube. This way the flow of the water/worth is stopped.
 
+## specs
+* Weight: 55g
+* Voltage: 4.8v / 6v
+* Speed: 0.20sec/60deg (4.8v) - 0.16sec/60deg (6v)
+* Torque: 9.4kg.cm (4.8v) - 11kg.cm (6v)
+* Gear Material: Metal
+* Gear Type: Digital
+* Motor: Brushed
+* Dimension: 40.7*19.7*42.9mm
+* Temperature range: 0_ 55
+* Servo Plug: JR (Fits JR and Futaba)
+* Spline Count: 25
+
 ## pinout
 * Red: 5V power input
 * Brown: ground
