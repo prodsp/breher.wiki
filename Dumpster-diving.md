@@ -5,7 +5,7 @@ In our company's basement, we stumbled upon an old automatic brewing machine tha
 The features of the original machine was a fully automated brewing process, 20 liters brewing capacity, automatic water inlet, cooling and cleaning.
 It featured 2 water tanks, a stainless steel case with hatch doors for the tanks, a touchscreen for easy operation.
 
-<img src="https://github.com/prodsp/breher/assets/116065782/04e00d19-63fd-42a3-a628-02bccda08a85" width="600">
+<img src="https://github.com/prodsp/breher/assets/116065782/04e00d19-63fd-42a3-a628-02bccda08a85" width="800">
 
 We started disassembling the device: it was in a bad shape.
 It was clearly labeled as faulty, and to make matters worse, it was covered in grime. The remnants of worth were scattered all over the place, leaving behind a sticky residue. The worth was inside the electronics, rendering it useless. Other parts of the electronics were clearly missing.
