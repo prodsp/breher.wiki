@@ -61,6 +61,10 @@ https://github.com/prodsp/breher/assets/116065782/94a479bf-456b-4efa-9e09-7a4d2e
 <img src="https://github.com/prodsp/breher/assets/116065782/b62ae5f3-5b16-4b56-9cbf-bb963a207946" width="400" align="left" >
 <br clear="left"/>
 
+When the device is warm (above 50°C temperature), the H(1b) and S(2b) terminals are shorted. This is intended for useage of a "hot light". At room temperature the circuit is open.
+If the temperature of the heating element reaches a maximum value, the terminals P1(1a) és 2(2a) will be open circuit.
+
+
 # Solenoid
 <img src="https://github.com/prodsp/breher/assets/116065782/eff78d33-7465-4026-81ef-276b4468ad85" width="250" align="left" >
 To let the tap water in, there are two solenoids: FCS-180A3
