@@ -56,13 +56,13 @@ https://github.com/prodsp/breher/assets/116065782/94a479bf-456b-4efa-9e09-7a4d2e
 * H(1b): connect to MCU GPIO
 * GND: connect to N
 
-<img src="https://github.com/prodsp/breher/assets/116065782/feb48a36-e241-44e9-87b0-75f66062af34" width="350" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/feb48a36-e241-44e9-87b0-75f66062af34" width="400" align="left" >
 <br clear="left"/>
-<img src="https://github.com/prodsp/breher/assets/116065782/b62ae5f3-5b16-4b56-9cbf-bb963a207946" width="350" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/b62ae5f3-5b16-4b56-9cbf-bb963a207946" width="400" align="left" >
 <br clear="left"/>
 
 # Solenoid
-<img src="https://github.com/prodsp/breher/assets/116065782/eff78d33-7465-4026-81ef-276b4468ad85" width="350" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/eff78d33-7465-4026-81ef-276b4468ad85" width="250" align="left" >
 To let the tap water in, there are two solenoids: FCS-180A3
 CNKB plastic FCS-180A3 DC12V washing machine inlet water solenoid valve.
 They operate at 12V. Normally closed, it takes 12V 420 mA to keep open.
@@ -71,8 +71,8 @@ They operate at 12V. Normally closed, it takes 12V 420 mA to keep open.
 
 # Electronics
 ## power
-<img src="https://github.com/prodsp/breher/assets/116065782/c562d528-f165-4eff-a109-bc8b1cf50292" width="400" align="left" >
-<img src="https://github.com/prodsp/breher/assets/116065782/84eafd35-ce0c-4902-9c83-40457244e0fd" width="400" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/c562d528-f165-4eff-a109-bc8b1cf50292" width="250" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/84eafd35-ce0c-4902-9c83-40457244e0fd" width="250" align="left" >
 1 phase 230V 50Hz AC goes to a PCB. This PCB has a fuse, and some filtering circuit. This PCB distributes the 230V to the 2 heaters and to the AC DC converter. This converter is a Mean Well LRS-35-12. 12V 3A output. 2 solid state relays switch the 230V to the heaters.
 <br clear="left"/>
 <br clear="left"/>
