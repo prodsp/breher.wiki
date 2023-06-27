@@ -1,8 +1,8 @@
 We mounted the components to a board for easy proof of concept prototyping.
 
-<img src="https://github.com/prodsp/breher/assets/116065782/d8d01b11-c57f-42e4-97c1-208fbda45b8f" width="450" align="left" >
-<img src="https://github.com/prodsp/breher/assets/116065782/6eee29da-267f-40a5-b712-29f2a0ad49d0" width="450" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/d8d01b11-c57f-42e4-97c1-208fbda45b8f" width="600" align="left" >
 <br clear="left"/>
+<img src="https://github.com/prodsp/breher/assets/116065782/6eee29da-267f-40a5-b712-29f2a0ad49d0" width="600" align="left" >
 <br clear="left"/>
 
 We provide the 5V and 12V via 2 lab PSU. 5V goes throug a power sensor, so we can monitor the power of the raspberry and valves. 1-1 switched 12V goes through 1-1 power sensors, so we can monitor the power of the individual pumps, this way get some info about the water levels while pumping.
@@ -30,8 +30,8 @@ echo "0" > /sys/class/gpio/gpio16/value
 ```
 We implemented a [C++ class](https://github.com/prodsp/breher/blob/main/breherConsole/gpio.cpp) that does the same job.
 
-# Accessing INA216 current sensor
-Accessing the INA216 via I2C requires more tweeking. The linux kernel has driver for it by default. We just have to tell the kernel, where are the devices: which I2C bus, which I2C address. For this we should modify the device tree. The device tree basically is a description for the linux about the available hardware components in the system, and there topology, capabilities. Linux uses this information to enumerate devices, load the appropriate kernel modules, etc.
+# Accessing INA219 current sensor
+Accessing the INA219 via I2C requires more tweeking. The linux kernel has driver for it by default. We just have to tell the kernel, where are the devices: which I2C bus, which I2C address. For this we should modify the device tree. The device tree basically is a description for the linux about the available hardware components in the system, and there topology, capabilities. Linux uses this information to enumerate devices, load the appropriate kernel modules, etc.
 The device tree starts as a text file, or multiple text files (.dts, .dtsi), and a device tree compiler (dtc for short). We use the dtc to compile the device tree sources, and we will have a device tree binary, or device tree blob (.dtb). The raspberry pi os has device tree blobs for every type of raspbery, and the appropriate one will load at startup. We can tweak the already compiled device tree, by adding device tree overlays. Loading a device tree overlay will modify certain parts of the device tree by keeping other parts unchanged. It is also possible to decompile the .dtb, and get the sources, modify them, and recompile to get the .dtb once again.
 
 After enabling the ARM I2C interface on the raspberry OS, we decompiled the RPI4 device tree blob:
