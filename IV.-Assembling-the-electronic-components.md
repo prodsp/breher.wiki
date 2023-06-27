@@ -1,6 +1,9 @@
 We mounted the components to a board for easy proof of concept prototyping.
-![PXL_20230627_134634776](https://github.com/prodsp/breher/assets/116065782/d8d01b11-c57f-42e4-97c1-208fbda45b8f)
-![PXL_20230627_134717709](https://github.com/prodsp/breher/assets/116065782/6eee29da-267f-40a5-b712-29f2a0ad49d0)
+
+<img src="https://github.com/prodsp/breher/assets/116065782/d8d01b11-c57f-42e4-97c1-208fbda45b8f" width="450" align="left" >
+<img src="https://github.com/prodsp/breher/assets/116065782/6eee29da-267f-40a5-b712-29f2a0ad49d0" width="450" align="left" >
+<br clear="left"/>
+<br clear="left"/>
 
 We provide the 5V and 12V via 2 lab PSU. 5V goes throug a power sensor, so we can monitor the power of the raspberry and valves. 1-1 switched 12V goes through 1-1 power sensors, so we can monitor the power of the individual pumps, this way get some info about the water levels while pumping.
 The heaters and solenoid are not connected yet.
