@@ -330,3 +330,5 @@ echo 603000 > pwm0/duty_cycle
 ```
 We have a [C++ class](https://github.com/prodsp/breher/blob/main/breherConsole/valve.cpp) that is doing the same job.
 
+This setup is now capable of controlling all the valves, pumps, reading all the sensor data. This is enough to test the water cycles of the device.
+Later we will implement the 230V system, and add the heaters too.
